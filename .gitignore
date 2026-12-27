@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+.DS_Store
+deep_brain_market_history.csv
+deep_brain_wall_history.csv
